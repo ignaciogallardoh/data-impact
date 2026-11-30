@@ -7,7 +7,7 @@ mes a mes (enero 2025 – enero 2026).
 
 > Solemne 3 · Taller de Programación II · Universidad San Sebastián
 
-**App en la nube:** `https://<tu-app>.streamlit.app`  ← reemplazar tras desplegar
+**App en la nube:** https://dataimpact-aps-vejez.streamlit.app
 
 ## ¿A quién ayuda?
 - **Municipios / oficinas de adulto mayor:** saber cuántos vecinos dependen del APS y priorizar operativos.
@@ -54,9 +54,9 @@ streamlit run app.py
 ```
 
 ## Desplegar en Streamlit Community Cloud
-1. Subir esta carpeta a un repositorio **público** de GitHub (ej. `data-impact`).
+1. Subir esta carpeta a un repositorio **público** de GitHub (este: https://github.com/ignaciogallardoh/data-impact).
 2. Entrar a https://share.streamlit.io → **New app** → repositorio, rama `main`, archivo `app.py`.
-3. **Deploy** y pegar la URL arriba en este README.
+3. **Deploy**. App publicada en https://dataimpact-aps-vejez.streamlit.app
 
 ## Equipo
 Ignacio Gallardo · Yeser Maluquish · Alonso Álvarez · Nicolás Rodríguez
