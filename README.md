@@ -59,4 +59,4 @@ streamlit run app.py
 3. **Deploy**. App publicada en https://dataimpact-aps-vejez.streamlit.app
 
 ## Equipo
-Ignacio Gallardo · Yeser Maluquish · Alonso Álvarez · Nicolás Rodríguez
+Ignacio Gallardo · Yeser Maluquish
